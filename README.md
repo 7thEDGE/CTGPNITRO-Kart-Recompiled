@@ -1,6 +1,6 @@
 # CTGP NITRO Kart Recompiled
 
-**A native PC port experiment of the European Mario Kart DS, made by static recompilation — no emulator.**
+**A native PC port experiment of the European Mario Kart DS modded with CTGP NITRO patch, made by static recompilation — no emulator.**
 
 ## Disclaimer
 
