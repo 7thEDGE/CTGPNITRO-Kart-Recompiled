@@ -1,8 +1,4 @@
-<p align="center"><img src="logo/logo_horizontal.png" alt="DS Kart Recompiled" width="620"></p>
-
-<p align="center"><b>English</b> · <a href="#español">Español</a></p>
-
-# DS Kart Recompiled
+# CTGP NITRO Kart Recompiled
 
 **A native PC port of the European Mario Kart DS, made by static recompilation — no emulator.**
 
